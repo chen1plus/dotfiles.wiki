@@ -1,17 +1,23 @@
 First, install basic tools into `~/.local/bin`.
 
-```bash
+```sh
 export PATH=~/.local/bin:"$PATH"
 mkdir -p ~/.local/bin; cd ~/.local/bin
 curl https://zyedidia.github.io/eget.sh | sh
 eget --to=~/.local/bin SuperCuber/dotter
 ```
 
-Clone the repository and define packages to deploy.
+Clone the repository.
 
-```bash
+```sh
 git clone https://github.com/chen1plus/dotfiles.git ~/dotfiles
-cd ~/dotfiles; cat <<EOF >.dotter/local.toml
+```
+
+Create the local configuration file.
+
+```sh
+cd ~/dotfiles
+cat <<EOF >.dotter/local.toml
 includes = [".dotter/include/sc.toml"]
 packages = ["bash", "git", "zellij"]
 EOF
