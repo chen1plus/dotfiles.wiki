@@ -1,4 +1,4 @@
-Designed for non-privileged Linux environments.
+First, install basic tools into `~/.local/bin`.
 
 ```bash
 export PATH=~/.local/bin:"$PATH"
