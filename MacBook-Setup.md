@@ -1,5 +1,3 @@
-## Initial Setup
-
 Start by cloning the repository and installing packages.
 
 ```sh
@@ -8,7 +6,7 @@ git clone https://github.com/chen1plus/dotfiles.git ~/.config/dotfiles
 /opt/homebrew/bin/brew bundle install --file ~/.config/dotfiles/osx/Brewfile --verbose
 ```
 
-Set up system configuration files.
+Enable Touch ID for `sudo` and register the fish shell.
 
 ```sh
 sudo cp ~/.config/dotfiles/osx/etc/pam.d/sudo_local /etc/pam.d/sudo_local
