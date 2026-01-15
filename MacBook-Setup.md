@@ -13,10 +13,19 @@ sudo cp ~/.config/dotfiles/osx/etc/pam.d/sudo_local /etc/pam.d/sudo_local
 sudo cp ~/.config/dotfiles/osx/etc/shells /etc/shells
 ```
 
-Change default shell.
+Change default shell and reboot.
 
 ```sh
 chsh -s /opt/homebrew/bin/fish
+```
+
+Install fish plugins.
+
+```sh
+fisher install jethrokuan/z
+fisher install jorgebucaran/autopair.fish
+fisher install patrickf1/fzf.fish
+fisher install pure-fish/pure
 ```
 
 Restart and deploy packages.
@@ -26,9 +35,5 @@ cd ~/.config/dotfiles; cat <<EOF >.dotter/local.toml
 includes = [".dotter/include/osx.toml"]
 packages = ["fish", "ghostty", "git", "zed", "zellij"]
 EOF
-fisher install jethrokuan/z
-fisher install jorgebucaran/autopair.fish
-fisher install patrickf1/fzf.fish
-fisher install pure-fish/pure
 dotter deploy
 ```
