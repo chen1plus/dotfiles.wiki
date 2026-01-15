@@ -23,7 +23,9 @@ packages = ["bash", "git", "sc", "zellij"]
 EOF
 ```
 
-Deploy packages.
+Apply configurations and deploy packages.
+
+> `eget-update` is a script which updates all packages.
 
 ```bash
 dotter deploy; eget-update
