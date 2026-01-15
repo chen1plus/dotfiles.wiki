@@ -19,7 +19,7 @@ Create the local configuration file.
 cd ~/dotfiles
 cat <<EOF >.dotter/local.toml
 includes = [".dotter/base/sc.toml"]
-packages = ["bash", "git", "zellij"]
+packages = ["bash", "git", "sc", "zellij"]
 EOF
 ```
 
