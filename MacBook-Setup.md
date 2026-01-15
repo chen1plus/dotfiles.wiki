@@ -1,9 +1,16 @@
-Set up Homebrew and system configuration files.
+## Initial Setup
+
+Start by cloning the repository and installing packages.
 
 ```sh
 git clone https://github.com/chen1plus/dotfiles.git ~/.config/dotfiles
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 /opt/homebrew/bin/brew bundle install --file ~/.config/dotfiles/osx/Brewfile --verbose
+```
+
+Set up system configuration files.
+
+```sh
 sudo cp ~/.config/dotfiles/osx/etc/pam.d/sudo_local /etc/pam.d/sudo_local
 sudo cp ~/.config/dotfiles/osx/etc/shells /etc/shells
 ```
