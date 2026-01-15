@@ -28,12 +28,19 @@ fisher install patrickf1/fzf.fish
 fisher install pure-fish/pure
 ```
 
+Create the local configuration file.
 Restart and deploy packages.
 
 ```sh
-cd ~/.config/dotfiles; cat <<EOF >.dotter/local.toml
+cd ~/.config/dotfiles
+cat <<EOF >.dotter/local.toml
 includes = [".dotter/include/osx.toml"]
 packages = ["fish", "ghostty", "git", "zed", "zellij"]
 EOF
+```
+
+Apply all configurations.
+
+```sh
 dotter deploy
 ```
