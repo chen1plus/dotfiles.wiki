@@ -29,7 +29,6 @@ fisher install pure-fish/pure
 ```
 
 Create the local configuration file.
-Restart and deploy packages.
 
 ```sh
 cd ~/.config/dotfiles
