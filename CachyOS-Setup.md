@@ -1,5 +1,9 @@
 Clone the repository.
 
+```sh
+git clone https://github.com/chen1plus/dotfiles.git ~/.config/dotfiles
+```
+
 While [aconfmgr](https://github.com/CyberShadow/aconfmgr) is used to manage packages, it currently lacks system-level configuration management.
 
 ```sh
