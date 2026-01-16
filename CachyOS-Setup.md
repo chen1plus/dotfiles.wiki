@@ -6,6 +6,8 @@ git clone https://github.com/chen1plus/dotfiles.git ~/.config/dotfiles
 
 While [aconfmgr](https://github.com/CyberShadow/aconfmgr) is used to manage packages, it currently lacks system-level configuration management.
 
+> TODO: `aconfmgr` related instructions.
+
 ```sh
 cd ~/.config/dotfiles
 cat <<EOF >.dotter/local.toml
