@@ -23,3 +23,10 @@ Apply all configurations.
 ```sh
 dotter deploy
 ```
+
+(Optional) Install fish plugins.
+
+```sh
+fisher install jethrokuan/z
+fisher install patrickf1/fzf.fish
+```
