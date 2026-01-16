@@ -19,7 +19,7 @@ Change default shell and reboot.
 chsh -s /opt/homebrew/bin/fish
 ```
 
-Install fish plugins.
+(Optional) Install fish plugins.
 
 ```sh
 fisher install jethrokuan/z
