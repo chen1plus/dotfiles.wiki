@@ -1,4 +1,4 @@
-tuf
+Currently lacks system-level settings management.
 
 ```sh
 cd ~/dotfiles
