@@ -1,7 +1,9 @@
-Currently lacks system-level settings management.
+Clone the repository.
+
+While [aconfmgr](https://github.com/CyberShadow/aconfmgr) is used to manage packages, it currently lacks system-level configuration management.
 
 ```sh
-cd ~/dotfiles
+cd ~/.config/dotfiles
 cat <<EOF >.dotter/local.toml
 includes = [".dotter/base/linux.toml", ".dotter/ui/tuf15.toml"]
 packages = ["dms", "fastfetch", "fish", "ghostty", "git", "niri", "zed", "zellij"]
