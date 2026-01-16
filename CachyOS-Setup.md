@@ -8,6 +8,8 @@ While [aconfmgr](https://github.com/CyberShadow/aconfmgr) is used to manage pack
 
 > TODO: `aconfmgr` related instructions.
 
+Create the local configuration file.
+
 ```sh
 cd ~/.config/dotfiles
 cat <<EOF >.dotter/local.toml
