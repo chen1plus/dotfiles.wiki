@@ -33,7 +33,7 @@ Create the local configuration file.
 ```sh
 cd ~/.config/dotfiles
 cat <<EOF >.dotter/local.toml
-includes = [".dotter/base/osx.toml", ".dotter/ui/mba15.toml"]
+includes = [".dotter/base/osx.toml"]
 packages = ["fish", "ghostty", "git", "zed", "zellij"]
 EOF
 ```
